@@ -1,0 +1,8 @@
+# Resultados de tests automáticos
+# Esta carpeta se genera automáticamente al ejecutar tester_script.py
+
+# Ignorar sólo archivos temporales
+temp/
+
+# Pero mantener este .gitignore
+!.gitignore

@@ -1,0 +1,7 @@
+m,n,u,disponibilidad,plazas_totales,plazas_disp,optimo,tiempo
+80,10,10,0.7,100,70,Infeasible,Infeasible
+80,10,10,0.75,100,75,Infeasible,Infeasible
+80,10,10,0.78,100,78,Infeasible,Infeasible
+80,10,10,0.8,100,80,Timeout,Timeout
+80,10,10,0.82,100,82,Timeout,Timeout
+80,10,10,0.85,100,85,Timeout,Timeout

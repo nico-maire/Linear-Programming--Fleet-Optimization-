@@ -1,0 +1,25 @@
+# Fichero de datos generado por gen-1.py
+
+set BUSES := 1 2 3 4 5;
+
+param n := 3;
+param kd := 10.0;
+param kp := 100.0;
+
+param d :=
+  1 150
+  2 80
+  3 200
+  4 120
+  5 50
+;
+
+param p :=
+  1 10
+  2 15
+  3 5
+  4 12
+  5 25
+;
+
+end;

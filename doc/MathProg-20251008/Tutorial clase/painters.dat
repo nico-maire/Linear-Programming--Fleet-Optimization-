@@ -1,0 +1,19 @@
+data;
+
+set HOUSES := BLUE RED WHITE;
+set WORKERS := ONE TWO THREE;
+
+param MAX_WORK :=
+    ONE     1
+    TWO     1
+    THREE   1;
+
+param PAINT_TIME :=
+    BLUE    1
+    RED     1
+    WHITE   1;
+
+param LABOR_COST: BLUE RED WHITE:=
+      ONE         1   1    1
+      TWO         1   1    1
+      THREE       1   1    1;
